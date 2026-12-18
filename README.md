@@ -13,6 +13,12 @@ Vendeurs, responsables de magasin, acheteurs, caissiers et équipes commerciales
 ## Démarrage
 Choisir un premier scénario, documenter les flux de commande et de stock, puis définir les tests et les protections des données clients.
 
+## Guides pratiques
+- [Démonstration locale d’un catalogue Saleor](TUTORIEL.md)
+- [Modèle de fiche produit fictive](docs/fiche-produit.md)
+
+Le guide reste en local : aucun paiement, service cloud ou jeu de données client n’est requis.
+
 Suivi central : [GITHUB_PROJECTS_SYNC.md](https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md).
 ## Classement et suivi
 
